@@ -1,0 +1,15 @@
+[package]
+name = "samp-server-protocol"
+version = "0.1.0"
+edition = "2021"
+description = "Wire murni server SA-MP 0.3.7 / 0.3DL dalam Rust: BitStream, format RPC, paket query/RCON, parser server.cfg, format baris log"
+license = "MIT"
+
+[lib]
+name = "samp_server_protocol"
+path = "src/lib.rs"
+
+[dependencies]
+# Tanpa dependensi eksternal — std saja (crates-plan.md §1).
+
+[dev-dependencies]
